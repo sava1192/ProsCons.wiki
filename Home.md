@@ -1,6 +1,6 @@
 **Minimal user story:**
 As a user I want ot be able to add pros and cons to the lists.
-To do this I want to time list label into a filed 'PROS' or 'CONS' and then push 'add' button or press 'enter'. After that list item should appers in list.
+To do this I want to tipe list label into a filed 'PROS' or 'CONS' and then push 'add' button or press 'enter'. After that list item should appers in list.
 Each item should have some 'weight' (hearts on picture).
 When I add item there should be some default weight, and I want to be able to change it.
 I want to have posibility to edit or delete some list item.
